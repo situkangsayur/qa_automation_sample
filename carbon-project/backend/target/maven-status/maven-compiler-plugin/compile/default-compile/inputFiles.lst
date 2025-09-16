@@ -1,0 +1,6 @@
+/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/backend/src/main/java/com/carbon/carbonbackend/registerservice/RegisterService.java
+/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/backend/src/main/java/com/carbon/carbonbackend/registerservice/RegisterServiceImpl.java
+/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/backend/src/main/java/com/carbon/carbonbackend/CarbonBackendApplication.java
+/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/backend/src/main/java/com/carbon/carbonbackend/model/Register.java
+/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/backend/src/main/java/com/carbon/carbonbackend/repository/RegisterRepository.java
+/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/backend/src/main/java/com/carbon/carbonbackend/controller/RegisterController.java

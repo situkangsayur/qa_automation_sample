@@ -1,0 +1,584 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "register-api-crud-operations;create-a-new-register",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Create a new register",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the API endpoint is \"http://localhost:8080/api/registers\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 611773
+            }
+          },
+          {
+            "arguments": [
+              {
+                "content": "{\n  \"name\": \"John Doe\",\n  \"email\": \"john.doe@example.com\",\n  \"password\": \"password123\"\n}",
+                "line": 6
+              }
+            ],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I send a POST request with body:",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32974789
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "the response status code should be 201",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:83"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 922418
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "the response should contain \"id\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1204482
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "the response should contain \"name\" with value \"John Doe\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:91"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 373851
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "the response should contain \"email\" with value \"john.doe@example.com\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:91"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 276672
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "register-api-crud-operations;get-all-registers",
+        "keyword": "Scenario",
+        "line": 18,
+        "name": "Get all registers",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 19,
+            "name": "the API endpoint is \"http://localhost:8080/api/registers\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 142808
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "I send a GET request",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 13068852
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "the response status code should be 200",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:83"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 287753
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "the response should be an array",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:95"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 613837
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 23,
+            "name": "the array should contain at least one item with \"name\" as \"John Doe\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:99"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 599211
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "register-api-crud-operations;get-a-register-by-id",
+        "keyword": "Scenario",
+        "line": 25,
+        "name": "Get a register by ID",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 26,
+            "name": "the API endpoint is \"http://localhost:8080/api/registers\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 85774
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 27,
+            "name": "I have a register with name \"Jane Doe\", email \"jane.doe@example.com\", and password \"securepassword\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7887361
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 28,
+            "name": "I send a GET request to \"/{id}\" with the created register ID",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:42"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7603787
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 29,
+            "name": "the response status code should be 200",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:83"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 554073
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 30,
+            "name": "the response should contain \"name\" with value \"Jane Doe\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:91"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 698943
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 31,
+            "name": "the response should contain \"email\" with value \"jane.doe@example.com\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:91"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 247102
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "register-api-crud-operations;update-an-existing-register",
+        "keyword": "Scenario",
+        "line": 33,
+        "name": "Update an existing register",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 34,
+            "name": "the API endpoint is \"http://localhost:8080/api/registers\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 103015
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 35,
+            "name": "I have a register with name \"Peter Pan\", email \"peter.pan@example.com\", and password \"neverland\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9772334
+            }
+          },
+          {
+            "arguments": [
+              {
+                "content": "{\n  \"name\": \"Peter Parker\",\n  \"email\": \"peter.parker@example.com\",\n  \"password\": \"spiderman\"\n}",
+                "line": 37
+              }
+            ],
+            "keyword": "When ",
+            "line": 36,
+            "name": "I send a PUT request to \"/{id}\" with the created register ID and body:",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12530653
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 44,
+            "name": "the response status code should be 200",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:83"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 214124
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 45,
+            "name": "the response should contain \"name\" with value \"Peter Parker\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:91"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 222507
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 46,
+            "name": "the response should contain \"email\" with value \"peter.parker@example.com\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:91"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 206259
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "register-api-crud-operations;delete-a-register",
+        "keyword": "Scenario",
+        "line": 48,
+        "name": "Delete a register",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 49,
+            "name": "the API endpoint is \"http://localhost:8080/api/registers\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 120710
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 50,
+            "name": "I have a register with name \"Alice Wonderland\", email \"alice.w@example.com\", and password \"rabbitHole\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9358128
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 51,
+            "name": "I send a DELETE request to \"/{id}\" with the created register ID",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11636402
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 52,
+            "name": "the response status code should be 204",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:83"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 205061
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "register-api-crud-operations;attempt-to-get-a-non-existent-register",
+        "keyword": "Scenario",
+        "line": 54,
+        "name": "Attempt to get a non-existent register",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 55,
+            "name": "the API endpoint is \"http://localhost:8080/api/registers\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 108619
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 56,
+            "name": "I send a GET request to \"/nonexistentid123\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:58"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 21248079
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 57,
+            "name": "the response status code should be 404",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:83"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 166880
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "register-api-crud-operations;attempt-to-update-a-non-existent-register",
+        "keyword": "Scenario",
+        "line": 59,
+        "name": "Attempt to update a non-existent register",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 60,
+            "name": "the API endpoint is \"http://localhost:8080/api/registers\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 70539
+            }
+          },
+          {
+            "arguments": [
+              {
+                "content": "{\n  \"name\": \"Non Existent\",\n  \"email\": \"non.existent@example.com\",\n  \"password\": \"password\"\n}",
+                "line": 62
+              }
+            ],
+            "keyword": "When ",
+            "line": 61,
+            "name": "I send a PUT request to \"/nonexistentid123\" with body:",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10348868
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 69,
+            "name": "the response status code should be 404",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:83"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 147750
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "register-api-crud-operations;attempt-to-delete-a-non-existent-register",
+        "keyword": "Scenario",
+        "line": 71,
+        "name": "Attempt to delete a non-existent register",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 72,
+            "name": "the API endpoint is \"http://localhost:8080/api/registers\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 64577
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 73,
+            "name": "I send a DELETE request to \"/nonexistentid123\"",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:75"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8081502
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 74,
+            "name": "the response status code should be 204",
+            "match": {
+              "location": "file:/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-backend/features/step_definitions/registerSteps.ts:83"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 252276
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "register-api-crud-operations",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Register API CRUD Operations",
+    "tags": [],
+    "uri": "features/register.feature"
+  }
+]

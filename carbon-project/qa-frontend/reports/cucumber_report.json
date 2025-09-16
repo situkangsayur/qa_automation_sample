@@ -1,0 +1,543 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "register-form-crud-operations;user-can-register-successfully",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "User can register successfully",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1618866974
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the register page",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:18"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5008902240,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-frontend/node_modules/.pnpm/@cucumber+cucumber@10.9.0/node_modules/@cucumber/cucumber/src/time.ts:52:14)\n    at listOnTimeout (node:internal/timers:588:17)\n    at processTimers (node:internal/timers:523:7)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I fill in \"name\" with \"John Doe\"",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:32"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "I fill in \"email\" with \"john.doe@example.com\"",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:32"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I fill in \"password\" with \"password123\"",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:32"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I click the \"Add Register\" button",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:36"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "I should see \"John Doe\" in the list of registered users",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:45"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I should see \"john.doe@example.com\" in the list of registered users",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:45"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 67796784
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "register-form-crud-operations;user-can-edit-an-existing-register",
+        "keyword": "Scenario",
+        "line": 12,
+        "name": "User can edit an existing register",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 185880982
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 13,
+            "name": "I am on the register page",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:18"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5003225284,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-frontend/node_modules/.pnpm/@cucumber+cucumber@10.9.0/node_modules/@cucumber/cucumber/src/time.ts:52:14)\n    at listOnTimeout (node:internal/timers:588:17)\n    at processTimers (node:internal/timers:523:7)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "I have a registered user with name \"Jane Doe\", email \"jane.doe@example.com\", and password \"securepassword\"",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:22"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "I click the \"Edit\" button for \"Jane Doe\"",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:40"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "I fill in \"name\" with \"Jane Smith\"",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:32"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "I fill in \"email\" with \"jane.smith@example.com\"",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:32"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "I click the \"Update Register\" button",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:36"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "I should see \"Jane Smith\" in the list of registered users",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:45"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "I should not see \"Jane Doe\" in the list of registered users",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:49"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 39522793
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "register-form-crud-operations;user-can-delete-an-existing-register",
+        "keyword": "Scenario",
+        "line": 22,
+        "name": "User can delete an existing register",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 168053633
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 23,
+            "name": "I am on the register page",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2739627976
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 24,
+            "name": "I have a registered user with name \"Peter Pan\", email \"peter.pan@example.com\", and password \"neverland\"",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2801050590
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 25,
+            "name": "I click the \"Delete\" button for \"Peter Pan\"",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:40"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 47550842
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 26,
+            "name": "I should not see \"Peter Pan\" in the list of registered users",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:49"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5002406015,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-frontend/node_modules/.pnpm/@cucumber+cucumber@10.9.0/node_modules/@cucumber/cucumber/src/time.ts:52:14)\n    at listOnTimeout (node:internal/timers:588:17)\n    at processTimers (node:internal/timers:523:7)"
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 35779067
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "register-form-crud-operations;user-cannot-register-with-empty-fields",
+        "keyword": "Scenario",
+        "line": 28,
+        "name": "User cannot register with empty fields",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 109029276
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 29,
+            "name": "I am on the register page",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 236503604
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 30,
+            "name": "I click the \"Add Register\" button",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 83553522
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 31,
+            "name": "I should see a validation error for \"name\"",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:53"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5002485889,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-frontend/node_modules/.pnpm/@cucumber+cucumber@10.9.0/node_modules/@cucumber/cucumber/src/time.ts:52:14)\n    at listOnTimeout (node:internal/timers:588:17)\n    at processTimers (node:internal/timers:523:7)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 32,
+            "name": "I should see a validation error for \"email\"",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:53"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 33,
+            "name": "I should see a validation error for \"password\"",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:53"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 42209881
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "register-form-crud-operations;user-cannot-register-with-invalid-email-format",
+        "keyword": "Scenario",
+        "line": 35,
+        "name": "User cannot register with invalid email format",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 89937051
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 36,
+            "name": "I am on the register page",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 291994872
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 37,
+            "name": "I fill in \"name\" with \"Invalid Email\"",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 72119707
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 38,
+            "name": "I fill in \"email\" with \"invalid-email\"",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 34173688
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 39,
+            "name": "I fill in \"password\" with \"password123\"",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 33036025
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 40,
+            "name": "I click the \"Add Register\" button",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 77309210
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 41,
+            "name": "I should see a validation error for \"email\"",
+            "match": {
+              "location": "features/step_definitions/registerFormSteps.ts:53"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5001376696,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (/home/hendri/jejakin/samples/qa_automation/sample_qa_automation/carbon-project/qa-frontend/node_modules/.pnpm/@cucumber+cucumber@10.9.0/node_modules/@cucumber/cucumber/src/time.ts:52:14)\n    at listOnTimeout (node:internal/timers:588:17)\n    at processTimers (node:internal/timers:523:7)"
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 56522510
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "register-form-crud-operations",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Register Form CRUD Operations",
+    "tags": [],
+    "uri": "features/register-form.feature"
+  }
+]

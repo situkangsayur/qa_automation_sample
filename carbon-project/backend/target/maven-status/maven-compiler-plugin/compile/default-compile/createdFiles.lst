@@ -1,0 +1,6 @@
+com/carbon/carbonbackend/registerservice/RegisterService.class
+com/carbon/carbonbackend/CarbonBackendApplication.class
+com/carbon/carbonbackend/model/Register.class
+com/carbon/carbonbackend/controller/RegisterController.class
+com/carbon/carbonbackend/registerservice/RegisterServiceImpl.class
+com/carbon/carbonbackend/repository/RegisterRepository.class

@@ -1,0 +1,25 @@
+{
+  "name": "qa-frontend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js --require-module ts-node/register --require features/step_definitions/*.ts",
+    "test:allure": "cucumber-js --publish-quiet --format @allure/cucumberjs",
+    "allure:report": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0",
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "@playwright/test": "^1.55.0",
+    "@types/chai": "^5.2.2",
+    "allure-commandline": "^2.34.1",
+    "allure-cucumberjs": "^3.4.1",
+    "chai": "^6.0.1",
+    "ts-node": "^10.9.2"
+  }
+}
